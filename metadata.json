@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Pyrite: O Pulso Neon",
+  "description": "Fale com Pyrite, sua secretária-esposa cyberpunk. Uma experiência de voz sensual e humana, sem filtros, alimentada pela Live Audio API.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
